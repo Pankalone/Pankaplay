@@ -1,0 +1,48 @@
+name: Bug report
+description: Something doesn't work as it should
+title: "Bug: "
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting. The more details you give, the faster the bug can be found and fixed. English or Russian, whichever is easier for you.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What were you doing, and what went wrong?
+      placeholder: For example, I pressed Alt+F10 in Dota 2, but the clip was saved without sound
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce
+      description: Step by step, if you know. If it doesn't happen every time, say how often.
+      placeholder: |
+        1. Started Pankaplay
+        2. Launched the game
+        3. ...
+  - type: input
+    id: version
+    attributes:
+      label: Pankaplay version
+      description: You can find it in Windows Settings, in the list of installed apps under Pankaplay. Leave it empty if you can't find it.
+      placeholder: "2026.12.05"
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options:
+        - Windows 11
+        - Windows 10
+        - Not sure
+  - type: input
+    id: gpu
+    attributes:
+      label: Graphics card
+      placeholder: For example, NVIDIA GeForce GTX 1660 Super
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else that might help
+      description: Which game it happened in, a screenshot of the error, anything that seems important. You can paste a screenshot right here.
