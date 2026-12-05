@@ -26,7 +26,7 @@ body:
     id: version
     attributes:
       label: Pankaplay version
-      description: You can find it in Windows Settings, in the list of installed apps under Pankaplay. Leave it empty if you can't find it.
+      description: If you opened this form from Pankaplay, it's already filled in. Otherwise you can find it in Windows Settings, in the list of installed apps under Pankaplay.
       placeholder: "2026.12.05"
   - type: dropdown
     id: windows
@@ -41,6 +41,12 @@ body:
     attributes:
       label: Graphics card
       placeholder: For example, NVIDIA GeForce GTX 1660 Super
+  - type: textarea
+    id: tech
+    attributes:
+      label: Technical details
+      description: Pankaplay fills this in when you report a problem from the app (Settings, Report a problem). It has no user names, folder paths or device names. Check it before sending and remove anything you'd rather not share.
+      render: text
   - type: textarea
     id: extra
     attributes:
